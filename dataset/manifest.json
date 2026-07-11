@@ -1,0 +1,3458 @@
+[
+  {
+    "file": "neutral_en-us_00.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "Kids are talking by the door",
+    "pitch": 47,
+    "speed": 142,
+    "amplitude": 100
+  },
+  {
+    "file": "neutral_en-us_01.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 49,
+    "speed": 149,
+    "amplitude": 96
+  },
+  {
+    "file": "neutral_en-us_02.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "The weather is changing fast today",
+    "pitch": 47,
+    "speed": 144,
+    "amplitude": 105
+  },
+  {
+    "file": "neutral_en-us_03.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "She walked into the room slowly",
+    "pitch": 46,
+    "speed": 142,
+    "amplitude": 94
+  },
+  {
+    "file": "neutral_en-us_04.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 49,
+    "speed": 149,
+    "amplitude": 108
+  },
+  {
+    "file": "neutral_en-us_05.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "Please close the window before you leave",
+    "pitch": 46,
+    "speed": 148,
+    "amplitude": 105
+  },
+  {
+    "file": "neutral_en-us_06.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 49,
+    "speed": 156,
+    "amplitude": 100
+  },
+  {
+    "file": "neutral_en-us_07.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 46,
+    "speed": 147,
+    "amplitude": 105
+  },
+  {
+    "file": "neutral_en-us_08.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "We are going to the market later",
+    "pitch": 51,
+    "speed": 150,
+    "amplitude": 96
+  },
+  {
+    "file": "neutral_en-us_09.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "The children played in the garden all day",
+    "pitch": 49,
+    "speed": 152,
+    "amplitude": 95
+  },
+  {
+    "file": "neutral_en-us_10.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "It is getting late and we should go",
+    "pitch": 47,
+    "speed": 154,
+    "amplitude": 95
+  },
+  {
+    "file": "neutral_en-us_11.wav",
+    "emotion": "neutral",
+    "voice": "en-us",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 51,
+    "speed": 153,
+    "amplitude": 100
+  },
+  {
+    "file": "neutral_en-gb_00.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "Kids are talking by the door",
+    "pitch": 46,
+    "speed": 156,
+    "amplitude": 95
+  },
+  {
+    "file": "neutral_en-gb_01.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 52,
+    "speed": 144,
+    "amplitude": 101
+  },
+  {
+    "file": "neutral_en-gb_02.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "The weather is changing fast today",
+    "pitch": 51,
+    "speed": 148,
+    "amplitude": 94
+  },
+  {
+    "file": "neutral_en-gb_03.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "She walked into the room slowly",
+    "pitch": 46,
+    "speed": 149,
+    "amplitude": 101
+  },
+  {
+    "file": "neutral_en-gb_04.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 47,
+    "speed": 149,
+    "amplitude": 95
+  },
+  {
+    "file": "neutral_en-gb_05.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "Please close the window before you leave",
+    "pitch": 52,
+    "speed": 150,
+    "amplitude": 106
+  },
+  {
+    "file": "neutral_en-gb_06.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 51,
+    "speed": 147,
+    "amplitude": 103
+  },
+  {
+    "file": "neutral_en-gb_07.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 51,
+    "speed": 148,
+    "amplitude": 100
+  },
+  {
+    "file": "neutral_en-gb_08.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "We are going to the market later",
+    "pitch": 47,
+    "speed": 147,
+    "amplitude": 99
+  },
+  {
+    "file": "neutral_en-gb_09.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "The children played in the garden all day",
+    "pitch": 48,
+    "speed": 156,
+    "amplitude": 104
+  },
+  {
+    "file": "neutral_en-gb_10.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "It is getting late and we should go",
+    "pitch": 50,
+    "speed": 149,
+    "amplitude": 102
+  },
+  {
+    "file": "neutral_en-gb_11.wav",
+    "emotion": "neutral",
+    "voice": "en-gb",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 46,
+    "speed": 149,
+    "amplitude": 93
+  },
+  {
+    "file": "neutral_en-gb-x-rp_00.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "Kids are talking by the door",
+    "pitch": 51,
+    "speed": 154,
+    "amplitude": 100
+  },
+  {
+    "file": "neutral_en-gb-x-rp_01.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 47,
+    "speed": 148,
+    "amplitude": 102
+  },
+  {
+    "file": "neutral_en-gb-x-rp_02.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "The weather is changing fast today",
+    "pitch": 49,
+    "speed": 157,
+    "amplitude": 104
+  },
+  {
+    "file": "neutral_en-gb-x-rp_03.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "She walked into the room slowly",
+    "pitch": 53,
+    "speed": 146,
+    "amplitude": 100
+  },
+  {
+    "file": "neutral_en-gb-x-rp_04.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 48,
+    "speed": 149,
+    "amplitude": 100
+  },
+  {
+    "file": "neutral_en-gb-x-rp_05.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "Please close the window before you leave",
+    "pitch": 52,
+    "speed": 154,
+    "amplitude": 103
+  },
+  {
+    "file": "neutral_en-gb-x-rp_06.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 49,
+    "speed": 146,
+    "amplitude": 108
+  },
+  {
+    "file": "neutral_en-gb-x-rp_07.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 53,
+    "speed": 144,
+    "amplitude": 93
+  },
+  {
+    "file": "neutral_en-gb-x-rp_08.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "We are going to the market later",
+    "pitch": 47,
+    "speed": 146,
+    "amplitude": 97
+  },
+  {
+    "file": "neutral_en-gb-x-rp_09.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "The children played in the garden all day",
+    "pitch": 52,
+    "speed": 144,
+    "amplitude": 104
+  },
+  {
+    "file": "neutral_en-gb-x-rp_10.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "It is getting late and we should go",
+    "pitch": 52,
+    "speed": 156,
+    "amplitude": 108
+  },
+  {
+    "file": "neutral_en-gb-x-rp_11.wav",
+    "emotion": "neutral",
+    "voice": "en-gb-x-rp",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 50,
+    "speed": 142,
+    "amplitude": 95
+  },
+  {
+    "file": "neutral_en-us-nyc_00.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "Kids are talking by the door",
+    "pitch": 54,
+    "speed": 150,
+    "amplitude": 102
+  },
+  {
+    "file": "neutral_en-us-nyc_01.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 47,
+    "speed": 151,
+    "amplitude": 105
+  },
+  {
+    "file": "neutral_en-us-nyc_02.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "The weather is changing fast today",
+    "pitch": 48,
+    "speed": 156,
+    "amplitude": 92
+  },
+  {
+    "file": "neutral_en-us-nyc_03.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "She walked into the room slowly",
+    "pitch": 50,
+    "speed": 158,
+    "amplitude": 97
+  },
+  {
+    "file": "neutral_en-us-nyc_04.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 54,
+    "speed": 145,
+    "amplitude": 101
+  },
+  {
+    "file": "neutral_en-us-nyc_05.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "Please close the window before you leave",
+    "pitch": 54,
+    "speed": 148,
+    "amplitude": 96
+  },
+  {
+    "file": "neutral_en-us-nyc_06.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 51,
+    "speed": 147,
+    "amplitude": 108
+  },
+  {
+    "file": "neutral_en-us-nyc_07.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 46,
+    "speed": 152,
+    "amplitude": 107
+  },
+  {
+    "file": "neutral_en-us-nyc_08.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "We are going to the market later",
+    "pitch": 46,
+    "speed": 145,
+    "amplitude": 103
+  },
+  {
+    "file": "neutral_en-us-nyc_09.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "The children played in the garden all day",
+    "pitch": 50,
+    "speed": 149,
+    "amplitude": 93
+  },
+  {
+    "file": "neutral_en-us-nyc_10.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "It is getting late and we should go",
+    "pitch": 49,
+    "speed": 144,
+    "amplitude": 94
+  },
+  {
+    "file": "neutral_en-us-nyc_11.wav",
+    "emotion": "neutral",
+    "voice": "en-us-nyc",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 53,
+    "speed": 144,
+    "amplitude": 96
+  },
+  {
+    "file": "calm_en-us_00.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "Kids are talking by the door",
+    "pitch": 40,
+    "speed": 127,
+    "amplitude": 82
+  },
+  {
+    "file": "calm_en-us_01.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 42,
+    "speed": 128,
+    "amplitude": 90
+  },
+  {
+    "file": "calm_en-us_02.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "The weather is changing fast today",
+    "pitch": 41,
+    "speed": 118,
+    "amplitude": 86
+  },
+  {
+    "file": "calm_en-us_03.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "She walked into the room slowly",
+    "pitch": 44,
+    "speed": 123,
+    "amplitude": 91
+  },
+  {
+    "file": "calm_en-us_04.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 46,
+    "speed": 126,
+    "amplitude": 80
+  },
+  {
+    "file": "calm_en-us_05.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "Please close the window before you leave",
+    "pitch": 41,
+    "speed": 119,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-us_06.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 43,
+    "speed": 112,
+    "amplitude": 84
+  },
+  {
+    "file": "calm_en-us_07.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 41,
+    "speed": 112,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-us_08.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "We are going to the market later",
+    "pitch": 38,
+    "speed": 119,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-us_09.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "The children played in the garden all day",
+    "pitch": 38,
+    "speed": 122,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-us_10.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "It is getting late and we should go",
+    "pitch": 46,
+    "speed": 119,
+    "amplitude": 85
+  },
+  {
+    "file": "calm_en-us_11.wav",
+    "emotion": "calm",
+    "voice": "en-us",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 45,
+    "speed": 118,
+    "amplitude": 81
+  },
+  {
+    "file": "calm_en-gb_00.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "Kids are talking by the door",
+    "pitch": 45,
+    "speed": 119,
+    "amplitude": 92
+  },
+  {
+    "file": "calm_en-gb_01.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 44,
+    "speed": 118,
+    "amplitude": 80
+  },
+  {
+    "file": "calm_en-gb_02.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "The weather is changing fast today",
+    "pitch": 39,
+    "speed": 125,
+    "amplitude": 88
+  },
+  {
+    "file": "calm_en-gb_03.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "She walked into the room slowly",
+    "pitch": 44,
+    "speed": 125,
+    "amplitude": 91
+  },
+  {
+    "file": "calm_en-gb_04.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 38,
+    "speed": 115,
+    "amplitude": 78
+  },
+  {
+    "file": "calm_en-gb_05.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "Please close the window before you leave",
+    "pitch": 44,
+    "speed": 122,
+    "amplitude": 80
+  },
+  {
+    "file": "calm_en-gb_06.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 41,
+    "speed": 118,
+    "amplitude": 83
+  },
+  {
+    "file": "calm_en-gb_07.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 46,
+    "speed": 126,
+    "amplitude": 81
+  },
+  {
+    "file": "calm_en-gb_08.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "We are going to the market later",
+    "pitch": 44,
+    "speed": 117,
+    "amplitude": 85
+  },
+  {
+    "file": "calm_en-gb_09.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "The children played in the garden all day",
+    "pitch": 45,
+    "speed": 119,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-gb_10.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "It is getting late and we should go",
+    "pitch": 45,
+    "speed": 115,
+    "amplitude": 78
+  },
+  {
+    "file": "calm_en-gb_11.wav",
+    "emotion": "calm",
+    "voice": "en-gb",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 46,
+    "speed": 112,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-gb-x-rp_00.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "Kids are talking by the door",
+    "pitch": 41,
+    "speed": 117,
+    "amplitude": 90
+  },
+  {
+    "file": "calm_en-gb-x-rp_01.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 45,
+    "speed": 127,
+    "amplitude": 83
+  },
+  {
+    "file": "calm_en-gb-x-rp_02.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "The weather is changing fast today",
+    "pitch": 44,
+    "speed": 113,
+    "amplitude": 82
+  },
+  {
+    "file": "calm_en-gb-x-rp_03.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "She walked into the room slowly",
+    "pitch": 44,
+    "speed": 112,
+    "amplitude": 89
+  },
+  {
+    "file": "calm_en-gb-x-rp_04.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 42,
+    "speed": 126,
+    "amplitude": 86
+  },
+  {
+    "file": "calm_en-gb-x-rp_05.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "Please close the window before you leave",
+    "pitch": 44,
+    "speed": 127,
+    "amplitude": 81
+  },
+  {
+    "file": "calm_en-gb-x-rp_06.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 41,
+    "speed": 121,
+    "amplitude": 83
+  },
+  {
+    "file": "calm_en-gb-x-rp_07.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 38,
+    "speed": 113,
+    "amplitude": 87
+  },
+  {
+    "file": "calm_en-gb-x-rp_08.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "We are going to the market later",
+    "pitch": 38,
+    "speed": 113,
+    "amplitude": 92
+  },
+  {
+    "file": "calm_en-gb-x-rp_09.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "The children played in the garden all day",
+    "pitch": 46,
+    "speed": 128,
+    "amplitude": 82
+  },
+  {
+    "file": "calm_en-gb-x-rp_10.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "It is getting late and we should go",
+    "pitch": 38,
+    "speed": 128,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-gb-x-rp_11.wav",
+    "emotion": "calm",
+    "voice": "en-gb-x-rp",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 40,
+    "speed": 114,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-us-nyc_00.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "Kids are talking by the door",
+    "pitch": 41,
+    "speed": 124,
+    "amplitude": 80
+  },
+  {
+    "file": "calm_en-us-nyc_01.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 41,
+    "speed": 113,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-us-nyc_02.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "The weather is changing fast today",
+    "pitch": 44,
+    "speed": 128,
+    "amplitude": 87
+  },
+  {
+    "file": "calm_en-us-nyc_03.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "She walked into the room slowly",
+    "pitch": 42,
+    "speed": 118,
+    "amplitude": 87
+  },
+  {
+    "file": "calm_en-us-nyc_04.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 41,
+    "speed": 120,
+    "amplitude": 89
+  },
+  {
+    "file": "calm_en-us-nyc_05.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "Please close the window before you leave",
+    "pitch": 40,
+    "speed": 121,
+    "amplitude": 91
+  },
+  {
+    "file": "calm_en-us-nyc_06.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 43,
+    "speed": 114,
+    "amplitude": 77
+  },
+  {
+    "file": "calm_en-us-nyc_07.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 45,
+    "speed": 115,
+    "amplitude": 79
+  },
+  {
+    "file": "calm_en-us-nyc_08.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "We are going to the market later",
+    "pitch": 46,
+    "speed": 118,
+    "amplitude": 93
+  },
+  {
+    "file": "calm_en-us-nyc_09.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "The children played in the garden all day",
+    "pitch": 42,
+    "speed": 116,
+    "amplitude": 88
+  },
+  {
+    "file": "calm_en-us-nyc_10.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "It is getting late and we should go",
+    "pitch": 39,
+    "speed": 119,
+    "amplitude": 88
+  },
+  {
+    "file": "calm_en-us-nyc_11.wav",
+    "emotion": "calm",
+    "voice": "en-us-nyc",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 42,
+    "speed": 117,
+    "amplitude": 91
+  },
+  {
+    "file": "happy_en-us_00.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "Kids are talking by the door",
+    "pitch": 72,
+    "speed": 179,
+    "amplitude": 138
+  },
+  {
+    "file": "happy_en-us_01.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 64,
+    "speed": 179,
+    "amplitude": 125
+  },
+  {
+    "file": "happy_en-us_02.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "The weather is changing fast today",
+    "pitch": 66,
+    "speed": 178,
+    "amplitude": 125
+  },
+  {
+    "file": "happy_en-us_03.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "She walked into the room slowly",
+    "pitch": 65,
+    "speed": 174,
+    "amplitude": 130
+  },
+  {
+    "file": "happy_en-us_04.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 68,
+    "speed": 176,
+    "amplitude": 132
+  },
+  {
+    "file": "happy_en-us_05.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "Please close the window before you leave",
+    "pitch": 67,
+    "speed": 178,
+    "amplitude": 138
+  },
+  {
+    "file": "happy_en-us_06.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 71,
+    "speed": 178,
+    "amplitude": 123
+  },
+  {
+    "file": "happy_en-us_07.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 65,
+    "speed": 183,
+    "amplitude": 130
+  },
+  {
+    "file": "happy_en-us_08.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "We are going to the market later",
+    "pitch": 64,
+    "speed": 170,
+    "amplitude": 132
+  },
+  {
+    "file": "happy_en-us_09.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "The children played in the garden all day",
+    "pitch": 66,
+    "speed": 178,
+    "amplitude": 127
+  },
+  {
+    "file": "happy_en-us_10.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "It is getting late and we should go",
+    "pitch": 71,
+    "speed": 183,
+    "amplitude": 122
+  },
+  {
+    "file": "happy_en-us_11.wav",
+    "emotion": "happy",
+    "voice": "en-us",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 65,
+    "speed": 172,
+    "amplitude": 126
+  },
+  {
+    "file": "happy_en-gb_00.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "Kids are talking by the door",
+    "pitch": 72,
+    "speed": 171,
+    "amplitude": 133
+  },
+  {
+    "file": "happy_en-gb_01.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 72,
+    "speed": 174,
+    "amplitude": 135
+  },
+  {
+    "file": "happy_en-gb_02.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "The weather is changing fast today",
+    "pitch": 66,
+    "speed": 171,
+    "amplitude": 131
+  },
+  {
+    "file": "happy_en-gb_03.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "She walked into the room slowly",
+    "pitch": 69,
+    "speed": 171,
+    "amplitude": 133
+  },
+  {
+    "file": "happy_en-gb_04.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 67,
+    "speed": 177,
+    "amplitude": 125
+  },
+  {
+    "file": "happy_en-gb_05.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "Please close the window before you leave",
+    "pitch": 69,
+    "speed": 183,
+    "amplitude": 126
+  },
+  {
+    "file": "happy_en-gb_06.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 67,
+    "speed": 175,
+    "amplitude": 127
+  },
+  {
+    "file": "happy_en-gb_07.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 70,
+    "speed": 170,
+    "amplitude": 127
+  },
+  {
+    "file": "happy_en-gb_08.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "We are going to the market later",
+    "pitch": 69,
+    "speed": 183,
+    "amplitude": 129
+  },
+  {
+    "file": "happy_en-gb_09.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "The children played in the garden all day",
+    "pitch": 68,
+    "speed": 175,
+    "amplitude": 125
+  },
+  {
+    "file": "happy_en-gb_10.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "It is getting late and we should go",
+    "pitch": 70,
+    "speed": 171,
+    "amplitude": 137
+  },
+  {
+    "file": "happy_en-gb_11.wav",
+    "emotion": "happy",
+    "voice": "en-gb",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 67,
+    "speed": 176,
+    "amplitude": 136
+  },
+  {
+    "file": "happy_en-gb-x-rp_00.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "Kids are talking by the door",
+    "pitch": 69,
+    "speed": 179,
+    "amplitude": 129
+  },
+  {
+    "file": "happy_en-gb-x-rp_01.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 67,
+    "speed": 170,
+    "amplitude": 128
+  },
+  {
+    "file": "happy_en-gb-x-rp_02.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "The weather is changing fast today",
+    "pitch": 70,
+    "speed": 180,
+    "amplitude": 130
+  },
+  {
+    "file": "happy_en-gb-x-rp_03.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "She walked into the room slowly",
+    "pitch": 65,
+    "speed": 178,
+    "amplitude": 133
+  },
+  {
+    "file": "happy_en-gb-x-rp_04.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 72,
+    "speed": 182,
+    "amplitude": 132
+  },
+  {
+    "file": "happy_en-gb-x-rp_05.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "Please close the window before you leave",
+    "pitch": 64,
+    "speed": 173,
+    "amplitude": 130
+  },
+  {
+    "file": "happy_en-gb-x-rp_06.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 66,
+    "speed": 178,
+    "amplitude": 123
+  },
+  {
+    "file": "happy_en-gb-x-rp_07.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 65,
+    "speed": 183,
+    "amplitude": 133
+  },
+  {
+    "file": "happy_en-gb-x-rp_08.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "We are going to the market later",
+    "pitch": 69,
+    "speed": 183,
+    "amplitude": 138
+  },
+  {
+    "file": "happy_en-gb-x-rp_09.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "The children played in the garden all day",
+    "pitch": 65,
+    "speed": 182,
+    "amplitude": 128
+  },
+  {
+    "file": "happy_en-gb-x-rp_10.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "It is getting late and we should go",
+    "pitch": 68,
+    "speed": 171,
+    "amplitude": 135
+  },
+  {
+    "file": "happy_en-gb-x-rp_11.wav",
+    "emotion": "happy",
+    "voice": "en-gb-x-rp",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 64,
+    "speed": 186,
+    "amplitude": 128
+  },
+  {
+    "file": "happy_en-us-nyc_00.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "Kids are talking by the door",
+    "pitch": 69,
+    "speed": 183,
+    "amplitude": 124
+  },
+  {
+    "file": "happy_en-us-nyc_01.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 69,
+    "speed": 180,
+    "amplitude": 125
+  },
+  {
+    "file": "happy_en-us-nyc_02.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "The weather is changing fast today",
+    "pitch": 68,
+    "speed": 186,
+    "amplitude": 131
+  },
+  {
+    "file": "happy_en-us-nyc_03.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "She walked into the room slowly",
+    "pitch": 70,
+    "speed": 180,
+    "amplitude": 134
+  },
+  {
+    "file": "happy_en-us-nyc_04.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 68,
+    "speed": 174,
+    "amplitude": 128
+  },
+  {
+    "file": "happy_en-us-nyc_05.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "Please close the window before you leave",
+    "pitch": 70,
+    "speed": 182,
+    "amplitude": 127
+  },
+  {
+    "file": "happy_en-us-nyc_06.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 68,
+    "speed": 182,
+    "amplitude": 122
+  },
+  {
+    "file": "happy_en-us-nyc_07.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 68,
+    "speed": 179,
+    "amplitude": 128
+  },
+  {
+    "file": "happy_en-us-nyc_08.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "We are going to the market later",
+    "pitch": 70,
+    "speed": 180,
+    "amplitude": 136
+  },
+  {
+    "file": "happy_en-us-nyc_09.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "The children played in the garden all day",
+    "pitch": 71,
+    "speed": 184,
+    "amplitude": 128
+  },
+  {
+    "file": "happy_en-us-nyc_10.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "It is getting late and we should go",
+    "pitch": 72,
+    "speed": 185,
+    "amplitude": 127
+  },
+  {
+    "file": "happy_en-us-nyc_11.wav",
+    "emotion": "happy",
+    "voice": "en-us-nyc",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 65,
+    "speed": 179,
+    "amplitude": 138
+  },
+  {
+    "file": "sad_en-us_00.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "Kids are talking by the door",
+    "pitch": 33,
+    "speed": 99,
+    "amplitude": 74
+  },
+  {
+    "file": "sad_en-us_01.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 32,
+    "speed": 104,
+    "amplitude": 73
+  },
+  {
+    "file": "sad_en-us_02.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "The weather is changing fast today",
+    "pitch": 30,
+    "speed": 97,
+    "amplitude": 68
+  },
+  {
+    "file": "sad_en-us_03.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "She walked into the room slowly",
+    "pitch": 31,
+    "speed": 112,
+    "amplitude": 69
+  },
+  {
+    "file": "sad_en-us_04.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 35,
+    "speed": 110,
+    "amplitude": 73
+  },
+  {
+    "file": "sad_en-us_05.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "Please close the window before you leave",
+    "pitch": 34,
+    "speed": 112,
+    "amplitude": 79
+  },
+  {
+    "file": "sad_en-us_06.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 31,
+    "speed": 101,
+    "amplitude": 67
+  },
+  {
+    "file": "sad_en-us_07.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 29,
+    "speed": 110,
+    "amplitude": 74
+  },
+  {
+    "file": "sad_en-us_08.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "We are going to the market later",
+    "pitch": 30,
+    "speed": 113,
+    "amplitude": 81
+  },
+  {
+    "file": "sad_en-us_09.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "The children played in the garden all day",
+    "pitch": 28,
+    "speed": 104,
+    "amplitude": 70
+  },
+  {
+    "file": "sad_en-us_10.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "It is getting late and we should go",
+    "pitch": 35,
+    "speed": 101,
+    "amplitude": 81
+  },
+  {
+    "file": "sad_en-us_11.wav",
+    "emotion": "sad",
+    "voice": "en-us",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 36,
+    "speed": 107,
+    "amplitude": 81
+  },
+  {
+    "file": "sad_en-gb_00.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "Kids are talking by the door",
+    "pitch": 36,
+    "speed": 110,
+    "amplitude": 81
+  },
+  {
+    "file": "sad_en-gb_01.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 30,
+    "speed": 112,
+    "amplitude": 81
+  },
+  {
+    "file": "sad_en-gb_02.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "The weather is changing fast today",
+    "pitch": 32,
+    "speed": 104,
+    "amplitude": 75
+  },
+  {
+    "file": "sad_en-gb_03.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "She walked into the room slowly",
+    "pitch": 36,
+    "speed": 112,
+    "amplitude": 74
+  },
+  {
+    "file": "sad_en-gb_04.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 32,
+    "speed": 111,
+    "amplitude": 69
+  },
+  {
+    "file": "sad_en-gb_05.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "Please close the window before you leave",
+    "pitch": 32,
+    "speed": 104,
+    "amplitude": 75
+  },
+  {
+    "file": "sad_en-gb_06.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 33,
+    "speed": 107,
+    "amplitude": 69
+  },
+  {
+    "file": "sad_en-gb_07.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 30,
+    "speed": 101,
+    "amplitude": 74
+  },
+  {
+    "file": "sad_en-gb_08.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "We are going to the market later",
+    "pitch": 34,
+    "speed": 101,
+    "amplitude": 73
+  },
+  {
+    "file": "sad_en-gb_09.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "The children played in the garden all day",
+    "pitch": 29,
+    "speed": 110,
+    "amplitude": 80
+  },
+  {
+    "file": "sad_en-gb_10.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "It is getting late and we should go",
+    "pitch": 33,
+    "speed": 111,
+    "amplitude": 80
+  },
+  {
+    "file": "sad_en-gb_11.wav",
+    "emotion": "sad",
+    "voice": "en-gb",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 28,
+    "speed": 103,
+    "amplitude": 80
+  },
+  {
+    "file": "sad_en-gb-x-rp_00.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "Kids are talking by the door",
+    "pitch": 34,
+    "speed": 97,
+    "amplitude": 79
+  },
+  {
+    "file": "sad_en-gb-x-rp_01.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 35,
+    "speed": 97,
+    "amplitude": 78
+  },
+  {
+    "file": "sad_en-gb-x-rp_02.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "The weather is changing fast today",
+    "pitch": 32,
+    "speed": 109,
+    "amplitude": 80
+  },
+  {
+    "file": "sad_en-gb-x-rp_03.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "She walked into the room slowly",
+    "pitch": 36,
+    "speed": 104,
+    "amplitude": 82
+  },
+  {
+    "file": "sad_en-gb-x-rp_04.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 31,
+    "speed": 105,
+    "amplitude": 80
+  },
+  {
+    "file": "sad_en-gb-x-rp_05.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "Please close the window before you leave",
+    "pitch": 35,
+    "speed": 97,
+    "amplitude": 79
+  },
+  {
+    "file": "sad_en-gb-x-rp_06.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 33,
+    "speed": 109,
+    "amplitude": 72
+  },
+  {
+    "file": "sad_en-gb-x-rp_07.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 35,
+    "speed": 101,
+    "amplitude": 67
+  },
+  {
+    "file": "sad_en-gb-x-rp_08.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "We are going to the market later",
+    "pitch": 34,
+    "speed": 97,
+    "amplitude": 69
+  },
+  {
+    "file": "sad_en-gb-x-rp_09.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "The children played in the garden all day",
+    "pitch": 34,
+    "speed": 101,
+    "amplitude": 81
+  },
+  {
+    "file": "sad_en-gb-x-rp_10.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "It is getting late and we should go",
+    "pitch": 30,
+    "speed": 98,
+    "amplitude": 75
+  },
+  {
+    "file": "sad_en-gb-x-rp_11.wav",
+    "emotion": "sad",
+    "voice": "en-gb-x-rp",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 34,
+    "speed": 107,
+    "amplitude": 73
+  },
+  {
+    "file": "sad_en-us-nyc_00.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "Kids are talking by the door",
+    "pitch": 35,
+    "speed": 107,
+    "amplitude": 77
+  },
+  {
+    "file": "sad_en-us-nyc_01.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 34,
+    "speed": 105,
+    "amplitude": 80
+  },
+  {
+    "file": "sad_en-us-nyc_02.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "The weather is changing fast today",
+    "pitch": 32,
+    "speed": 99,
+    "amplitude": 82
+  },
+  {
+    "file": "sad_en-us-nyc_03.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "She walked into the room slowly",
+    "pitch": 28,
+    "speed": 98,
+    "amplitude": 78
+  },
+  {
+    "file": "sad_en-us-nyc_04.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 31,
+    "speed": 99,
+    "amplitude": 68
+  },
+  {
+    "file": "sad_en-us-nyc_05.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "Please close the window before you leave",
+    "pitch": 28,
+    "speed": 104,
+    "amplitude": 73
+  },
+  {
+    "file": "sad_en-us-nyc_06.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 28,
+    "speed": 101,
+    "amplitude": 74
+  },
+  {
+    "file": "sad_en-us-nyc_07.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 30,
+    "speed": 112,
+    "amplitude": 70
+  },
+  {
+    "file": "sad_en-us-nyc_08.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "We are going to the market later",
+    "pitch": 31,
+    "speed": 111,
+    "amplitude": 75
+  },
+  {
+    "file": "sad_en-us-nyc_09.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "The children played in the garden all day",
+    "pitch": 33,
+    "speed": 102,
+    "amplitude": 70
+  },
+  {
+    "file": "sad_en-us-nyc_10.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "It is getting late and we should go",
+    "pitch": 30,
+    "speed": 106,
+    "amplitude": 70
+  },
+  {
+    "file": "sad_en-us-nyc_11.wav",
+    "emotion": "sad",
+    "voice": "en-us-nyc",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 28,
+    "speed": 106,
+    "amplitude": 79
+  },
+  {
+    "file": "angry_en-us_00.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "Kids are talking by the door",
+    "pitch": 60,
+    "speed": 193,
+    "amplitude": 174
+  },
+  {
+    "file": "angry_en-us_01.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 57,
+    "speed": 190,
+    "amplitude": 181
+  },
+  {
+    "file": "angry_en-us_02.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "The weather is changing fast today",
+    "pitch": 55,
+    "speed": 188,
+    "amplitude": 183
+  },
+  {
+    "file": "angry_en-us_03.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "She walked into the room slowly",
+    "pitch": 62,
+    "speed": 200,
+    "amplitude": 183
+  },
+  {
+    "file": "angry_en-us_04.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 55,
+    "speed": 203,
+    "amplitude": 182
+  },
+  {
+    "file": "angry_en-us_05.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "Please close the window before you leave",
+    "pitch": 54,
+    "speed": 200,
+    "amplitude": 187
+  },
+  {
+    "file": "angry_en-us_06.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 55,
+    "speed": 200,
+    "amplitude": 183
+  },
+  {
+    "file": "angry_en-us_07.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 61,
+    "speed": 191,
+    "amplitude": 185
+  },
+  {
+    "file": "angry_en-us_08.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "We are going to the market later",
+    "pitch": 56,
+    "speed": 203,
+    "amplitude": 180
+  },
+  {
+    "file": "angry_en-us_09.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "The children played in the garden all day",
+    "pitch": 62,
+    "speed": 202,
+    "amplitude": 186
+  },
+  {
+    "file": "angry_en-us_10.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "It is getting late and we should go",
+    "pitch": 60,
+    "speed": 195,
+    "amplitude": 182
+  },
+  {
+    "file": "angry_en-us_11.wav",
+    "emotion": "angry",
+    "voice": "en-us",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 57,
+    "speed": 189,
+    "amplitude": 180
+  },
+  {
+    "file": "angry_en-gb_00.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "Kids are talking by the door",
+    "pitch": 61,
+    "speed": 194,
+    "amplitude": 186
+  },
+  {
+    "file": "angry_en-gb_01.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 60,
+    "speed": 197,
+    "amplitude": 172
+  },
+  {
+    "file": "angry_en-gb_02.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "The weather is changing fast today",
+    "pitch": 61,
+    "speed": 197,
+    "amplitude": 177
+  },
+  {
+    "file": "angry_en-gb_03.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "She walked into the room slowly",
+    "pitch": 61,
+    "speed": 193,
+    "amplitude": 183
+  },
+  {
+    "file": "angry_en-gb_04.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 58,
+    "speed": 197,
+    "amplitude": 180
+  },
+  {
+    "file": "angry_en-gb_05.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "Please close the window before you leave",
+    "pitch": 58,
+    "speed": 187,
+    "amplitude": 188
+  },
+  {
+    "file": "angry_en-gb_06.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 57,
+    "speed": 189,
+    "amplitude": 179
+  },
+  {
+    "file": "angry_en-gb_07.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 60,
+    "speed": 202,
+    "amplitude": 179
+  },
+  {
+    "file": "angry_en-gb_08.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "We are going to the market later",
+    "pitch": 61,
+    "speed": 202,
+    "amplitude": 186
+  },
+  {
+    "file": "angry_en-gb_09.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "The children played in the garden all day",
+    "pitch": 54,
+    "speed": 189,
+    "amplitude": 181
+  },
+  {
+    "file": "angry_en-gb_10.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "It is getting late and we should go",
+    "pitch": 57,
+    "speed": 199,
+    "amplitude": 179
+  },
+  {
+    "file": "angry_en-gb_11.wav",
+    "emotion": "angry",
+    "voice": "en-gb",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 58,
+    "speed": 198,
+    "amplitude": 187
+  },
+  {
+    "file": "angry_en-gb-x-rp_00.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "Kids are talking by the door",
+    "pitch": 62,
+    "speed": 203,
+    "amplitude": 183
+  },
+  {
+    "file": "angry_en-gb-x-rp_01.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 60,
+    "speed": 197,
+    "amplitude": 183
+  },
+  {
+    "file": "angry_en-gb-x-rp_02.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "The weather is changing fast today",
+    "pitch": 61,
+    "speed": 195,
+    "amplitude": 181
+  },
+  {
+    "file": "angry_en-gb-x-rp_03.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "She walked into the room slowly",
+    "pitch": 58,
+    "speed": 194,
+    "amplitude": 175
+  },
+  {
+    "file": "angry_en-gb-x-rp_04.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 57,
+    "speed": 197,
+    "amplitude": 175
+  },
+  {
+    "file": "angry_en-gb-x-rp_05.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "Please close the window before you leave",
+    "pitch": 62,
+    "speed": 192,
+    "amplitude": 178
+  },
+  {
+    "file": "angry_en-gb-x-rp_06.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 57,
+    "speed": 202,
+    "amplitude": 180
+  },
+  {
+    "file": "angry_en-gb-x-rp_07.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 62,
+    "speed": 196,
+    "amplitude": 175
+  },
+  {
+    "file": "angry_en-gb-x-rp_08.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "We are going to the market later",
+    "pitch": 57,
+    "speed": 196,
+    "amplitude": 179
+  },
+  {
+    "file": "angry_en-gb-x-rp_09.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "The children played in the garden all day",
+    "pitch": 59,
+    "speed": 192,
+    "amplitude": 181
+  },
+  {
+    "file": "angry_en-gb-x-rp_10.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "It is getting late and we should go",
+    "pitch": 54,
+    "speed": 191,
+    "amplitude": 180
+  },
+  {
+    "file": "angry_en-gb-x-rp_11.wav",
+    "emotion": "angry",
+    "voice": "en-gb-x-rp",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 54,
+    "speed": 188,
+    "amplitude": 181
+  },
+  {
+    "file": "angry_en-us-nyc_00.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "Kids are talking by the door",
+    "pitch": 56,
+    "speed": 202,
+    "amplitude": 175
+  },
+  {
+    "file": "angry_en-us-nyc_01.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 54,
+    "speed": 196,
+    "amplitude": 187
+  },
+  {
+    "file": "angry_en-us-nyc_02.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "The weather is changing fast today",
+    "pitch": 61,
+    "speed": 201,
+    "amplitude": 182
+  },
+  {
+    "file": "angry_en-us-nyc_03.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "She walked into the room slowly",
+    "pitch": 56,
+    "speed": 188,
+    "amplitude": 180
+  },
+  {
+    "file": "angry_en-us-nyc_04.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 61,
+    "speed": 190,
+    "amplitude": 174
+  },
+  {
+    "file": "angry_en-us-nyc_05.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "Please close the window before you leave",
+    "pitch": 60,
+    "speed": 202,
+    "amplitude": 174
+  },
+  {
+    "file": "angry_en-us-nyc_06.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 54,
+    "speed": 191,
+    "amplitude": 176
+  },
+  {
+    "file": "angry_en-us-nyc_07.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 58,
+    "speed": 189,
+    "amplitude": 179
+  },
+  {
+    "file": "angry_en-us-nyc_08.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "We are going to the market later",
+    "pitch": 55,
+    "speed": 200,
+    "amplitude": 179
+  },
+  {
+    "file": "angry_en-us-nyc_09.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "The children played in the garden all day",
+    "pitch": 62,
+    "speed": 199,
+    "amplitude": 186
+  },
+  {
+    "file": "angry_en-us-nyc_10.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "It is getting late and we should go",
+    "pitch": 61,
+    "speed": 196,
+    "amplitude": 185
+  },
+  {
+    "file": "angry_en-us-nyc_11.wav",
+    "emotion": "angry",
+    "voice": "en-us-nyc",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 58,
+    "speed": 188,
+    "amplitude": 175
+  },
+  {
+    "file": "fearful_en-us_00.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "Kids are talking by the door",
+    "pitch": 63,
+    "speed": 186,
+    "amplitude": 90
+  },
+  {
+    "file": "fearful_en-us_01.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 61,
+    "speed": 185,
+    "amplitude": 89
+  },
+  {
+    "file": "fearful_en-us_02.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "The weather is changing fast today",
+    "pitch": 62,
+    "speed": 182,
+    "amplitude": 87
+  },
+  {
+    "file": "fearful_en-us_03.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "She walked into the room slowly",
+    "pitch": 60,
+    "speed": 193,
+    "amplitude": 96
+  },
+  {
+    "file": "fearful_en-us_04.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 67,
+    "speed": 189,
+    "amplitude": 83
+  },
+  {
+    "file": "fearful_en-us_05.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "Please close the window before you leave",
+    "pitch": 63,
+    "speed": 189,
+    "amplitude": 91
+  },
+  {
+    "file": "fearful_en-us_06.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 67,
+    "speed": 182,
+    "amplitude": 89
+  },
+  {
+    "file": "fearful_en-us_07.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 64,
+    "speed": 186,
+    "amplitude": 95
+  },
+  {
+    "file": "fearful_en-us_08.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "We are going to the market later",
+    "pitch": 61,
+    "speed": 187,
+    "amplitude": 86
+  },
+  {
+    "file": "fearful_en-us_09.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "The children played in the garden all day",
+    "pitch": 64,
+    "speed": 184,
+    "amplitude": 84
+  },
+  {
+    "file": "fearful_en-us_10.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "It is getting late and we should go",
+    "pitch": 60,
+    "speed": 185,
+    "amplitude": 91
+  },
+  {
+    "file": "fearful_en-us_11.wav",
+    "emotion": "fearful",
+    "voice": "en-us",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 64,
+    "speed": 194,
+    "amplitude": 85
+  },
+  {
+    "file": "fearful_en-gb_00.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "Kids are talking by the door",
+    "pitch": 67,
+    "speed": 189,
+    "amplitude": 94
+  },
+  {
+    "file": "fearful_en-gb_01.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 64,
+    "speed": 196,
+    "amplitude": 97
+  },
+  {
+    "file": "fearful_en-gb_02.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "The weather is changing fast today",
+    "pitch": 67,
+    "speed": 182,
+    "amplitude": 83
+  },
+  {
+    "file": "fearful_en-gb_03.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "She walked into the room slowly",
+    "pitch": 66,
+    "speed": 190,
+    "amplitude": 90
+  },
+  {
+    "file": "fearful_en-gb_04.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 60,
+    "speed": 182,
+    "amplitude": 89
+  },
+  {
+    "file": "fearful_en-gb_05.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "Please close the window before you leave",
+    "pitch": 60,
+    "speed": 188,
+    "amplitude": 83
+  },
+  {
+    "file": "fearful_en-gb_06.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 62,
+    "speed": 195,
+    "amplitude": 98
+  },
+  {
+    "file": "fearful_en-gb_07.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 67,
+    "speed": 188,
+    "amplitude": 87
+  },
+  {
+    "file": "fearful_en-gb_08.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "We are going to the market later",
+    "pitch": 66,
+    "speed": 195,
+    "amplitude": 84
+  },
+  {
+    "file": "fearful_en-gb_09.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "The children played in the garden all day",
+    "pitch": 67,
+    "speed": 191,
+    "amplitude": 95
+  },
+  {
+    "file": "fearful_en-gb_10.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "It is getting late and we should go",
+    "pitch": 65,
+    "speed": 190,
+    "amplitude": 85
+  },
+  {
+    "file": "fearful_en-gb_11.wav",
+    "emotion": "fearful",
+    "voice": "en-gb",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 62,
+    "speed": 190,
+    "amplitude": 95
+  },
+  {
+    "file": "fearful_en-gb-x-rp_00.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "Kids are talking by the door",
+    "pitch": 67,
+    "speed": 189,
+    "amplitude": 94
+  },
+  {
+    "file": "fearful_en-gb-x-rp_01.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 68,
+    "speed": 181,
+    "amplitude": 96
+  },
+  {
+    "file": "fearful_en-gb-x-rp_02.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "The weather is changing fast today",
+    "pitch": 61,
+    "speed": 190,
+    "amplitude": 90
+  },
+  {
+    "file": "fearful_en-gb-x-rp_03.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "She walked into the room slowly",
+    "pitch": 65,
+    "speed": 183,
+    "amplitude": 94
+  },
+  {
+    "file": "fearful_en-gb-x-rp_04.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 68,
+    "speed": 180,
+    "amplitude": 96
+  },
+  {
+    "file": "fearful_en-gb-x-rp_05.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "Please close the window before you leave",
+    "pitch": 66,
+    "speed": 181,
+    "amplitude": 88
+  },
+  {
+    "file": "fearful_en-gb-x-rp_06.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 68,
+    "speed": 191,
+    "amplitude": 97
+  },
+  {
+    "file": "fearful_en-gb-x-rp_07.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 67,
+    "speed": 181,
+    "amplitude": 88
+  },
+  {
+    "file": "fearful_en-gb-x-rp_08.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "We are going to the market later",
+    "pitch": 64,
+    "speed": 184,
+    "amplitude": 91
+  },
+  {
+    "file": "fearful_en-gb-x-rp_09.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "The children played in the garden all day",
+    "pitch": 67,
+    "speed": 195,
+    "amplitude": 85
+  },
+  {
+    "file": "fearful_en-gb-x-rp_10.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "It is getting late and we should go",
+    "pitch": 60,
+    "speed": 187,
+    "amplitude": 87
+  },
+  {
+    "file": "fearful_en-gb-x-rp_11.wav",
+    "emotion": "fearful",
+    "voice": "en-gb-x-rp",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 64,
+    "speed": 180,
+    "amplitude": 95
+  },
+  {
+    "file": "fearful_en-us-nyc_00.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "Kids are talking by the door",
+    "pitch": 61,
+    "speed": 187,
+    "amplitude": 85
+  },
+  {
+    "file": "fearful_en-us-nyc_01.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 67,
+    "speed": 183,
+    "amplitude": 86
+  },
+  {
+    "file": "fearful_en-us-nyc_02.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "The weather is changing fast today",
+    "pitch": 67,
+    "speed": 189,
+    "amplitude": 98
+  },
+  {
+    "file": "fearful_en-us-nyc_03.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "She walked into the room slowly",
+    "pitch": 64,
+    "speed": 193,
+    "amplitude": 97
+  },
+  {
+    "file": "fearful_en-us-nyc_04.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 67,
+    "speed": 187,
+    "amplitude": 96
+  },
+  {
+    "file": "fearful_en-us-nyc_05.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "Please close the window before you leave",
+    "pitch": 68,
+    "speed": 184,
+    "amplitude": 94
+  },
+  {
+    "file": "fearful_en-us-nyc_06.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 63,
+    "speed": 196,
+    "amplitude": 86
+  },
+  {
+    "file": "fearful_en-us-nyc_07.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 61,
+    "speed": 188,
+    "amplitude": 95
+  },
+  {
+    "file": "fearful_en-us-nyc_08.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "We are going to the market later",
+    "pitch": 65,
+    "speed": 196,
+    "amplitude": 90
+  },
+  {
+    "file": "fearful_en-us-nyc_09.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "The children played in the garden all day",
+    "pitch": 60,
+    "speed": 189,
+    "amplitude": 91
+  },
+  {
+    "file": "fearful_en-us-nyc_10.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "It is getting late and we should go",
+    "pitch": 67,
+    "speed": 184,
+    "amplitude": 96
+  },
+  {
+    "file": "fearful_en-us-nyc_11.wav",
+    "emotion": "fearful",
+    "voice": "en-us-nyc",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 68,
+    "speed": 195,
+    "amplitude": 93
+  },
+  {
+    "file": "disgust_en-us_00.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "Kids are talking by the door",
+    "pitch": 39,
+    "speed": 139,
+    "amplitude": 111
+  },
+  {
+    "file": "disgust_en-us_01.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 39,
+    "speed": 133,
+    "amplitude": 104
+  },
+  {
+    "file": "disgust_en-us_02.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "The weather is changing fast today",
+    "pitch": 40,
+    "speed": 134,
+    "amplitude": 110
+  },
+  {
+    "file": "disgust_en-us_03.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "She walked into the room slowly",
+    "pitch": 34,
+    "speed": 137,
+    "amplitude": 112
+  },
+  {
+    "file": "disgust_en-us_04.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 40,
+    "speed": 139,
+    "amplitude": 101
+  },
+  {
+    "file": "disgust_en-us_05.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "Please close the window before you leave",
+    "pitch": 41,
+    "speed": 128,
+    "amplitude": 101
+  },
+  {
+    "file": "disgust_en-us_06.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 42,
+    "speed": 137,
+    "amplitude": 100
+  },
+  {
+    "file": "disgust_en-us_07.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 41,
+    "speed": 130,
+    "amplitude": 113
+  },
+  {
+    "file": "disgust_en-us_08.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "We are going to the market later",
+    "pitch": 41,
+    "speed": 127,
+    "amplitude": 101
+  },
+  {
+    "file": "disgust_en-us_09.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "The children played in the garden all day",
+    "pitch": 40,
+    "speed": 131,
+    "amplitude": 99
+  },
+  {
+    "file": "disgust_en-us_10.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "It is getting late and we should go",
+    "pitch": 41,
+    "speed": 135,
+    "amplitude": 107
+  },
+  {
+    "file": "disgust_en-us_11.wav",
+    "emotion": "disgust",
+    "voice": "en-us",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 40,
+    "speed": 129,
+    "amplitude": 107
+  },
+  {
+    "file": "disgust_en-gb_00.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "Kids are talking by the door",
+    "pitch": 42,
+    "speed": 139,
+    "amplitude": 107
+  },
+  {
+    "file": "disgust_en-gb_01.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 41,
+    "speed": 128,
+    "amplitude": 99
+  },
+  {
+    "file": "disgust_en-gb_02.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "The weather is changing fast today",
+    "pitch": 37,
+    "speed": 136,
+    "amplitude": 104
+  },
+  {
+    "file": "disgust_en-gb_03.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "She walked into the room slowly",
+    "pitch": 35,
+    "speed": 140,
+    "amplitude": 100
+  },
+  {
+    "file": "disgust_en-gb_04.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 35,
+    "speed": 141,
+    "amplitude": 102
+  },
+  {
+    "file": "disgust_en-gb_05.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "Please close the window before you leave",
+    "pitch": 38,
+    "speed": 127,
+    "amplitude": 98
+  },
+  {
+    "file": "disgust_en-gb_06.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 39,
+    "speed": 128,
+    "amplitude": 106
+  },
+  {
+    "file": "disgust_en-gb_07.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 39,
+    "speed": 138,
+    "amplitude": 110
+  },
+  {
+    "file": "disgust_en-gb_08.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "We are going to the market later",
+    "pitch": 36,
+    "speed": 134,
+    "amplitude": 113
+  },
+  {
+    "file": "disgust_en-gb_09.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "The children played in the garden all day",
+    "pitch": 40,
+    "speed": 132,
+    "amplitude": 102
+  },
+  {
+    "file": "disgust_en-gb_10.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "It is getting late and we should go",
+    "pitch": 36,
+    "speed": 129,
+    "amplitude": 109
+  },
+  {
+    "file": "disgust_en-gb_11.wav",
+    "emotion": "disgust",
+    "voice": "en-gb",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 37,
+    "speed": 142,
+    "amplitude": 101
+  },
+  {
+    "file": "disgust_en-gb-x-rp_00.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "Kids are talking by the door",
+    "pitch": 37,
+    "speed": 141,
+    "amplitude": 105
+  },
+  {
+    "file": "disgust_en-gb-x-rp_01.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 41,
+    "speed": 135,
+    "amplitude": 97
+  },
+  {
+    "file": "disgust_en-gb-x-rp_02.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "The weather is changing fast today",
+    "pitch": 41,
+    "speed": 136,
+    "amplitude": 102
+  },
+  {
+    "file": "disgust_en-gb-x-rp_03.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "She walked into the room slowly",
+    "pitch": 35,
+    "speed": 141,
+    "amplitude": 108
+  },
+  {
+    "file": "disgust_en-gb-x-rp_04.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 38,
+    "speed": 140,
+    "amplitude": 105
+  },
+  {
+    "file": "disgust_en-gb-x-rp_05.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "Please close the window before you leave",
+    "pitch": 41,
+    "speed": 136,
+    "amplitude": 103
+  },
+  {
+    "file": "disgust_en-gb-x-rp_06.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 40,
+    "speed": 142,
+    "amplitude": 100
+  },
+  {
+    "file": "disgust_en-gb-x-rp_07.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 37,
+    "speed": 139,
+    "amplitude": 108
+  },
+  {
+    "file": "disgust_en-gb-x-rp_08.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "We are going to the market later",
+    "pitch": 38,
+    "speed": 136,
+    "amplitude": 97
+  },
+  {
+    "file": "disgust_en-gb-x-rp_09.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "The children played in the garden all day",
+    "pitch": 40,
+    "speed": 135,
+    "amplitude": 97
+  },
+  {
+    "file": "disgust_en-gb-x-rp_10.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "It is getting late and we should go",
+    "pitch": 34,
+    "speed": 142,
+    "amplitude": 106
+  },
+  {
+    "file": "disgust_en-gb-x-rp_11.wav",
+    "emotion": "disgust",
+    "voice": "en-gb-x-rp",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 37,
+    "speed": 138,
+    "amplitude": 104
+  },
+  {
+    "file": "disgust_en-us-nyc_00.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "Kids are talking by the door",
+    "pitch": 37,
+    "speed": 135,
+    "amplitude": 101
+  },
+  {
+    "file": "disgust_en-us-nyc_01.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 35,
+    "speed": 128,
+    "amplitude": 106
+  },
+  {
+    "file": "disgust_en-us-nyc_02.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "The weather is changing fast today",
+    "pitch": 41,
+    "speed": 128,
+    "amplitude": 108
+  },
+  {
+    "file": "disgust_en-us-nyc_03.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "She walked into the room slowly",
+    "pitch": 36,
+    "speed": 129,
+    "amplitude": 106
+  },
+  {
+    "file": "disgust_en-us-nyc_04.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 39,
+    "speed": 140,
+    "amplitude": 102
+  },
+  {
+    "file": "disgust_en-us-nyc_05.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "Please close the window before you leave",
+    "pitch": 37,
+    "speed": 131,
+    "amplitude": 108
+  },
+  {
+    "file": "disgust_en-us-nyc_06.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 42,
+    "speed": 143,
+    "amplitude": 105
+  },
+  {
+    "file": "disgust_en-us-nyc_07.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 36,
+    "speed": 135,
+    "amplitude": 112
+  },
+  {
+    "file": "disgust_en-us-nyc_08.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "We are going to the market later",
+    "pitch": 38,
+    "speed": 137,
+    "amplitude": 100
+  },
+  {
+    "file": "disgust_en-us-nyc_09.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "The children played in the garden all day",
+    "pitch": 41,
+    "speed": 129,
+    "amplitude": 101
+  },
+  {
+    "file": "disgust_en-us-nyc_10.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "It is getting late and we should go",
+    "pitch": 37,
+    "speed": 139,
+    "amplitude": 108
+  },
+  {
+    "file": "disgust_en-us-nyc_11.wav",
+    "emotion": "disgust",
+    "voice": "en-us-nyc",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 35,
+    "speed": 139,
+    "amplitude": 97
+  },
+  {
+    "file": "surprised_en-us_00.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "Kids are talking by the door",
+    "pitch": 74,
+    "speed": 170,
+    "amplitude": 146
+  },
+  {
+    "file": "surprised_en-us_01.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 75,
+    "speed": 175,
+    "amplitude": 144
+  },
+  {
+    "file": "surprised_en-us_02.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "The weather is changing fast today",
+    "pitch": 75,
+    "speed": 170,
+    "amplitude": 139
+  },
+  {
+    "file": "surprised_en-us_03.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "She walked into the room slowly",
+    "pitch": 77,
+    "speed": 167,
+    "amplitude": 142
+  },
+  {
+    "file": "surprised_en-us_04.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 73,
+    "speed": 169,
+    "amplitude": 146
+  },
+  {
+    "file": "surprised_en-us_05.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "Please close the window before you leave",
+    "pitch": 74,
+    "speed": 180,
+    "amplitude": 135
+  },
+  {
+    "file": "surprised_en-us_06.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 72,
+    "speed": 168,
+    "amplitude": 133
+  },
+  {
+    "file": "surprised_en-us_07.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 74,
+    "speed": 182,
+    "amplitude": 135
+  },
+  {
+    "file": "surprised_en-us_08.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "We are going to the market later",
+    "pitch": 71,
+    "speed": 174,
+    "amplitude": 136
+  },
+  {
+    "file": "surprised_en-us_09.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "The children played in the garden all day",
+    "pitch": 76,
+    "speed": 181,
+    "amplitude": 143
+  },
+  {
+    "file": "surprised_en-us_10.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "It is getting late and we should go",
+    "pitch": 78,
+    "speed": 180,
+    "amplitude": 136
+  },
+  {
+    "file": "surprised_en-us_11.wav",
+    "emotion": "surprised",
+    "voice": "en-us",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 76,
+    "speed": 170,
+    "amplitude": 147
+  },
+  {
+    "file": "surprised_en-gb_00.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "Kids are talking by the door",
+    "pitch": 76,
+    "speed": 175,
+    "amplitude": 133
+  },
+  {
+    "file": "surprised_en-gb_01.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 75,
+    "speed": 173,
+    "amplitude": 146
+  },
+  {
+    "file": "surprised_en-gb_02.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "The weather is changing fast today",
+    "pitch": 77,
+    "speed": 174,
+    "amplitude": 143
+  },
+  {
+    "file": "surprised_en-gb_03.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "She walked into the room slowly",
+    "pitch": 71,
+    "speed": 178,
+    "amplitude": 143
+  },
+  {
+    "file": "surprised_en-gb_04.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 70,
+    "speed": 179,
+    "amplitude": 140
+  },
+  {
+    "file": "surprised_en-gb_05.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "Please close the window before you leave",
+    "pitch": 73,
+    "speed": 170,
+    "amplitude": 146
+  },
+  {
+    "file": "surprised_en-gb_06.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 71,
+    "speed": 173,
+    "amplitude": 132
+  },
+  {
+    "file": "surprised_en-gb_07.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 70,
+    "speed": 177,
+    "amplitude": 139
+  },
+  {
+    "file": "surprised_en-gb_08.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "We are going to the market later",
+    "pitch": 72,
+    "speed": 173,
+    "amplitude": 134
+  },
+  {
+    "file": "surprised_en-gb_09.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "The children played in the garden all day",
+    "pitch": 78,
+    "speed": 173,
+    "amplitude": 138
+  },
+  {
+    "file": "surprised_en-gb_10.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "It is getting late and we should go",
+    "pitch": 73,
+    "speed": 177,
+    "amplitude": 136
+  },
+  {
+    "file": "surprised_en-gb_11.wav",
+    "emotion": "surprised",
+    "voice": "en-gb",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 70,
+    "speed": 175,
+    "amplitude": 136
+  },
+  {
+    "file": "surprised_en-gb-x-rp_00.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "Kids are talking by the door",
+    "pitch": 72,
+    "speed": 175,
+    "amplitude": 137
+  },
+  {
+    "file": "surprised_en-gb-x-rp_01.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 71,
+    "speed": 167,
+    "amplitude": 136
+  },
+  {
+    "file": "surprised_en-gb-x-rp_02.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "The weather is changing fast today",
+    "pitch": 70,
+    "speed": 178,
+    "amplitude": 139
+  },
+  {
+    "file": "surprised_en-gb-x-rp_03.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "She walked into the room slowly",
+    "pitch": 75,
+    "speed": 167,
+    "amplitude": 137
+  },
+  {
+    "file": "surprised_en-gb-x-rp_04.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 74,
+    "speed": 168,
+    "amplitude": 136
+  },
+  {
+    "file": "surprised_en-gb-x-rp_05.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "Please close the window before you leave",
+    "pitch": 76,
+    "speed": 183,
+    "amplitude": 135
+  },
+  {
+    "file": "surprised_en-gb-x-rp_06.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 71,
+    "speed": 182,
+    "amplitude": 146
+  },
+  {
+    "file": "surprised_en-gb-x-rp_07.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 75,
+    "speed": 183,
+    "amplitude": 135
+  },
+  {
+    "file": "surprised_en-gb-x-rp_08.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "We are going to the market later",
+    "pitch": 77,
+    "speed": 183,
+    "amplitude": 139
+  },
+  {
+    "file": "surprised_en-gb-x-rp_09.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "The children played in the garden all day",
+    "pitch": 70,
+    "speed": 183,
+    "amplitude": 141
+  },
+  {
+    "file": "surprised_en-gb-x-rp_10.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "It is getting late and we should go",
+    "pitch": 77,
+    "speed": 167,
+    "amplitude": 133
+  },
+  {
+    "file": "surprised_en-gb-x-rp_11.wav",
+    "emotion": "surprised",
+    "voice": "en-gb-x-rp",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 77,
+    "speed": 179,
+    "amplitude": 145
+  },
+  {
+    "file": "surprised_en-us-nyc_00.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "Kids are talking by the door",
+    "pitch": 71,
+    "speed": 182,
+    "amplitude": 146
+  },
+  {
+    "file": "surprised_en-us-nyc_01.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "Dogs are sitting by the door",
+    "pitch": 71,
+    "speed": 169,
+    "amplitude": 142
+  },
+  {
+    "file": "surprised_en-us-nyc_02.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "The weather is changing fast today",
+    "pitch": 72,
+    "speed": 169,
+    "amplitude": 136
+  },
+  {
+    "file": "surprised_en-us-nyc_03.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "She walked into the room slowly",
+    "pitch": 74,
+    "speed": 177,
+    "amplitude": 144
+  },
+  {
+    "file": "surprised_en-us-nyc_04.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "I cannot believe what just happened",
+    "pitch": 78,
+    "speed": 176,
+    "amplitude": 146
+  },
+  {
+    "file": "surprised_en-us-nyc_05.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "Please close the window before you leave",
+    "pitch": 78,
+    "speed": 180,
+    "amplitude": 135
+  },
+  {
+    "file": "surprised_en-us-nyc_06.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "The train arrives at nine in the morning",
+    "pitch": 71,
+    "speed": 173,
+    "amplitude": 145
+  },
+  {
+    "file": "surprised_en-us-nyc_07.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "He forgot his keys on the table again",
+    "pitch": 77,
+    "speed": 174,
+    "amplitude": 145
+  },
+  {
+    "file": "surprised_en-us-nyc_08.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "We are going to the market later",
+    "pitch": 75,
+    "speed": 181,
+    "amplitude": 144
+  },
+  {
+    "file": "surprised_en-us-nyc_09.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "The children played in the garden all day",
+    "pitch": 76,
+    "speed": 170,
+    "amplitude": 142
+  },
+  {
+    "file": "surprised_en-us-nyc_10.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "It is getting late and we should go",
+    "pitch": 76,
+    "speed": 177,
+    "amplitude": 140
+  },
+  {
+    "file": "surprised_en-us-nyc_11.wav",
+    "emotion": "surprised",
+    "voice": "en-us-nyc",
+    "sentence": "The coffee is still too hot to drink",
+    "pitch": 75,
+    "speed": 171,
+    "amplitude": 147
+  }
+]
